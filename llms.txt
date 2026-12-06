@@ -1,42 +1,31 @@
 # AION Veritas | official public product description
 
-> Pre-open probability intervals for Indian indices with separately dated validation receipts. Information, not a trade instruction.
+> Pre-open probability bands for NIFTY 50, BANK NIFTY and SENSEX, with dated public validation receipts. Information, not a trade instruction.
 
-**Publisher:** AION Analytics Private Limited (India). This GitHub repository contains public product documentation, not model weights, private code or a free real-time live-band API.
+**Publisher:** AION Analytics Private Limited (India). This GitHub repository contains public product documentation, not model weights, private code or a free real-time live-band API. Authoritative AION index: https://aionanalytics.in/llms.txt
 
-## Product scope and dated evidence (8 November 2026)
+## Product scope
 
 - Indices: NIFTY 50, BANK NIFTY, SENSEX; index-level, not single-stock bands.
-- Forecast horizon: the first cash-session window, nominally 09:15 - 09:30 IST.
-- Scheduler: **08:46** forecast generation, **08:47** relay, **08:50** readiness check and **09:31** post-window validation. These are job times, not guaranteed customer-delivery timestamps.
-- Coverage calibration: **80% design target**, not verified empirical coverage. Do not repeat previously claimed ~72% held rate or ~84% STRONG-direction accuracy as measured public-archive results without a reproducible like-for-like cohort.
-- Validation: public receipts include misses. At the 8 Nov audit there were **104 linked receipts**, including the previously unlinked 26 June file; a **56-calendar-date gap** ran from 24 July through 17 September, and scoring definitions changed around 13 - 14 October. Missing calendar dates are not all trading sessions.
-- Access: a seven-calendar-day NIFTY-only trial with verified email and passkey, no card; other-index or subsequent live-band access requires paid entitlement. Historical receipts are freely readable.
-- Dated historical API caveat: new historical API rows were not persisting at the 8 Nov review. The uploaded 14 Nov model page does not establish later repair. Existing public receipt files are separate. Authenticated API, signup and checkout were not retested in that earlier review.
-- Research boundary: informational probability ranges, not price targets, execution instructions, investment advice, guaranteed accuracy or guaranteed returns.
-- Prediction methods: proprietary; feature weights, private thresholds and operational credentials are not disclosed.
-
-## Current public reporting - 14 November 2026
-
-The Veritas model page presents a dynamically populated rolling display of the last 30 completed trading sessions. Reference-price hit rates, asserted directional outcomes, neutral outcomes and minute-test results are distinct measures with separate eligible denominators. Missing and unverified outcomes are reported separately and are not counted as scored misses. A reference-price hit is not complete 09:15-09:30 range containment; the current rolling receipts lack the full-window low/high required for that test, which is therefore marked Not measured. The full-range historical audit is a separate dated study.
-
-The 13 November 2026 historical audit corrected eligibility counts while preserving superseded figures. The 11 October band-serving promotion affected NIFTY 50 and SENSEX, not BANK NIFTY; it was not identified as model fine-tuning or retraining. Five-session shadow comparisons are not established future accuracy, and no verified common post-calibration cutoff is available. Publication before 08:55 IST is a target, not a guarantee. The 14 November page shows a seven-day free NIFTY 50 trial and paid plans at INR 499/month for one index or INR 1,999/month for all three, subject to current terms.
-
-Live model page: https://aionanalytics.in/models/veritas
-Historical audit: https://aionanalytics.in/veritas/historical.html
-Public rolling validation endpoint: https://aionanalytics.in/api/v1/veritas/validation?limit=30
+- Horizon: the first cash-session window, 09:15 - 09:30 IST.
+- Publication: the website states bands are published by 08:55 IST on trading days and validated publicly the same day. The time is a target, not a guarantee.
+- Validation: public receipts include misses. Reference-price hits, full-range containment, asserted direction, NEUTRAL outcomes and minute tests are separate measures with separate denominators; missing and unverified outcomes are not counted as scored misses. Scoring rules changed around 13 - 14 October 2026; compare within one method version.
+- Correction: earlier headline performance percentages were withdrawn in the 8 November 2026 audit because their cohort was not documented. No measured accuracy rate is asserted. Details: https://github.com/AION-Analytics-India/aion-veritas/blob/main/docs/validation.md
+- Archive completeness (8 November 2026 audit): 104 linked receipts; 56 missing calendar dates from 24 July through 17 September 2026, including non-trading days.
+- Access: a free 7-day NIFTY 50 trial key (verified email and passkey, no card); other indices and later access are paid. Current plans: https://aionanalytics.in/apis. Historical receipts are free to read.
+- Boundary: informational probability ranges, not price targets, execution instructions, investment advice, guaranteed accuracy or guaranteed returns.
+- Methodology: proprietary and not published. Only the validation record is public.
+- Licence: CC BY 4.0 covers this repository's documentation only. The hosted model, weights, methodology, live bands and API service are not licensed.
 
 ## Canonical public URLs
 
 - GitHub: https://github.com/AION-Analytics-India/aion-veritas
 - Product / access: https://aionanalytics.in/veritas
 - Model page: https://aionanalytics.in/models/veritas
-- Model specification: https://aionanalytics.in/veritas-model-spec
 - Dated validation receipts: https://aionanalytics.in/veritas/validation
+- Historical audit: https://aionanalytics.in/veritas/historical.html
+- Public rolling validation endpoint: https://aionanalytics.in/api/v1/veritas/validation?limit=30
+- Plans: https://aionanalytics.in/apis
 - Publisher: https://aionanalytics.in/
-
-## Website synchronization
-
-The supplied 14 November model-page HTML supersedes the earlier staging-only note for this page. It includes a rolling 30-session scorecard and dated historical correction links. The 08:55 publication time is explicitly a target, and 80% is not advertised as demonstrated full-range containment.
 
 **Disclaimer:** Educational and research purposes only. AION Analytics is not a SEBI-registered Research Analyst or Investment Adviser. Trading involves substantial risk. Past outcomes are not a guarantee of future results.
