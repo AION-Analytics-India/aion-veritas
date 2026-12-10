@@ -15,7 +15,7 @@
 - Access: a free 7-day NIFTY 50 trial key (verified email and passkey, no card); other indices and later access are paid. Current plans: https://aionanalytics.in/apis. Historical receipts are free to read.
 - Boundary: informational probability ranges, not price targets, execution instructions, investment advice, guaranteed accuracy or guaranteed returns.
 - Methodology: proprietary and not published. Only the validation record is public.
-- Licence: CC BY 4.0 covers this repository's documentation only. The hosted model, weights, methodology, live bands and API service are not licensed.
+- Licence: AION Proprietary Licence from 10 December 2026 (LICENSE); versions up to commit 2cd3391 were released under CC BY 4.0 and keep that licence. The hosted model, weights, methodology, live bands and API service are not licensed.
 
 ## Canonical public URLs
 

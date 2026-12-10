@@ -127,7 +127,7 @@ Not affiliated with Aion Analytics LLC (United States) or AION Labs (Israel).
 
 ## Licence
 
-The [CC BY 4.0 licence](LICENSE) covers the documentation in this repository (text and files). It does not cover the hosted Veritas model, its weights or methodology, the live bands, or the API service; none of those are licensed or distributed here.
+This repository is under the [AION Proprietary Licence](LICENSE) from 10 December 2026. You may read it, link to it and quote short passages with a citation. A commercial licence is required for any other use: contact@aionanalytics.in. Versions of this documentation published up to commit 2cd3391 (8 December 2026) were released under CC BY 4.0 and keep that licence. The hosted Veritas model, its weights and methodology, the live bands and the API service were never licensed or distributed here.
 
 ## Disclaimer
 
